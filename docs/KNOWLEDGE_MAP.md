@@ -78,6 +78,7 @@ flowchart TD
 1. [Python 3.15 迁移](../Python/Modern%20Python/PYTHON_315_MIGRATION_GUIDE.md)：核对编码、版本与回退。
 2. [Agent 评测](../Python/Modern%20AI/AGENT_EVALUATION_GUIDE.md)：对比答案和工具过程，不只看成功演示。
 3. [DuckDB 数据分析](../Python/Data%20Analysis/README.md)：用 SQL 汇总本地表格，再核对数据类型与结果。
+4. [Polars 惰性查询](<../Python/Data Analysis/POLARS_LAZY_QUERY_GUIDE.md>)：查看同一份订单数据的查询优化过程。
 
 ### 我想做算法和建模
 
@@ -108,6 +109,11 @@ flowchart TD
 | 推理模型如何去掉 Critic 网络做组内相对强化学习 | [Python 组相对策略优化 GRPO](<../Python/Modern AI/GRPO_GUIDE.md>) |
 | 回归结果如何增加预测区间 | [Python 保形预测](<../Python/Neural Network/UNCERTAINTY_GUIDE.md>) |
 | 速度场如何把噪声转成目标分布 | [Matlab Flow Matching](<../Matlab/Modern Computing/FLOW_MATCHING_GUIDE.md>) |
+| 已知区间平均速度时如何一步到达目标 | [Matlab MeanFlow 采样](<../Matlab/Modern Computing/MEAN_FLOW_SAMPLING_GUIDE.md>) |
+| 如何从带噪轨迹找出方程的主要项 | [Matlab 弱形式 SINDy](<../Matlab/Modern Computing/WEAK_SINDY_GUIDE.md>) |
+| 怎样单独控制旧内容擦除和新值写入 | [Python Gated DeltaNet-2](<../Python/Modern AI/DELTA_MEMORY_GUIDE.md>) |
+| 多个目标的结果还不确定时如何挑选下一次实验 | [Python 期望超体积改进](<../Python/Multi-Objective Optimization/EHVI_GUIDE.md>) |
+| 如何给矩阵权重和偏置选不同的优化器 | [Python Muon 实验](<../Python/Neural Network/MUON_OPTIMIZER_GUIDE.md>) |
 | 如何确认手写梯度是否正确 | [Mathematica 梯度检查](../Mathematica/Examples/GRADIENT_CHECK_GUIDE.md) |
 
 ## 学习策略

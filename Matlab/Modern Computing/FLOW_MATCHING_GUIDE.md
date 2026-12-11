@@ -128,6 +128,7 @@ v(t,x) = mu + slope(t)*(x-t*mu)
 
 ## 下一步入口
 
+- [MeanFlow 单步采样](MEAN_FLOW_SAMPLING_GUIDE.md)：用同类型高斯路径对照区间平均速度和瞬时速度积分。
 - [物理约束损失](physics_informed_loss_demo.m)
 - [Fourier Neural Operator 直觉](fourier_neural_operator_demo.m)
 - [Matlab 深度学习现代工作流](<../Neural Network/MODERN_WORKFLOW_GUIDE.md>)

@@ -20,6 +20,7 @@
 
 - [Python 3.15 新特性与迁移](Modern%20Python/PYTHON_315_MIGRATION_GUIDE.md)：先检查解释器与编码，再在独立环境验证新特性，不覆盖旧环境。
 - [DuckDB 数据分析入门](Data%20Analysis/README.md)：读取固定 CSV、执行分组汇总与参数化筛选，附可选 Parquet 临时文件验证。
+- [Polars 惰性查询](<Data Analysis/POLARS_LAZY_QUERY_GUIDE.md>)：用同一份 CSV 查看过滤下推和列裁剪。
 - [Agent 评测入门](Modern%20AI/AGENT_EVALUATION_GUIDE.md)：纯标准库离线评测台，区分答案准确率、严格任务成功率和工具错误率。
 
 - [uv 项目工作流](UV_WORKFLOW_GUIDE.md)：从依赖声明、锁文件到环境同步与测试，在独立练习目录操作。
@@ -71,6 +72,8 @@
 这些示例优先使用 Python 标准库，适合先理解原理，再继续学习 NumPy、scikit-learn 或 PyTorch。
 
 [保形预测教程与代码](<Neural Network/UNCERTAINTY_GUIDE.md>) 补充回归结果的区间校准、有限样本分位数和分布漂移的影响。
+
+[Muon 优化器教程与代码](<Neural Network/MUON_OPTIMIZER_GUIDE.md>) 使用 PyTorch CPU 演示如何给矩阵权重与偏置分配优化器。
 
 ### Modern AI
 

@@ -58,6 +58,7 @@
 - [Python 3.15 新特性与迁移](Python/Modern%20Python/PYTHON_315_MIGRATION_GUIDE.md)：编码、哨兵值、导入变化与回退流程
 - [Agent 评测入门](Python/Modern%20AI/AGENT_EVALUATION_GUIDE.md)：答案与过程分别计分、固定用例和离线评测
 - [DuckDB 数据分析入门](Python/Data%20Analysis/README.md)：CSV、SQL 汇总、参数绑定与临时 Parquet 往返
+- [Polars 惰性查询](<Python/Data Analysis/POLARS_LAZY_QUERY_GUIDE.md>)：用查询计划观察过滤下推和列裁剪
 
 - [MCP 工具协议与安全边界](Python/Modern%20AI/MCP_TOOLS_GUIDE.md)：工具发现、调用消息与离线练习
 - [混合检索与 RRF 排名融合](Python/Modern%20AI/HYBRID_RETRIEVAL_GUIDE.md)：多路排名、权重与检索评估
@@ -247,7 +248,10 @@ Learn/
 - [Modern AI](<Python/Modern AI/README.md>)：注意力、RoPE、分块 Softmax、GQA、KV Cache、推测解码、分页缓存、INT4 量化、RAG、LoRA 和稀疏 MoE 原理示例
 - [RoPE 与分块注意力教程](<Python/Modern AI/ATTENTION_MECHANICS_GUIDE.md>)：位置旋转、在线累积与计算结果验证
 - [保形预测教程](<Python/Neural Network/UNCERTAINTY_GUIDE.md>)：回归预测区间、独立校准与覆盖条件
+- [Muon 优化器教程](<Python/Neural Network/MUON_OPTIMIZER_GUIDE.md>)：用小网络比较矩阵优化器与 AdamW
 - [Multi-Objective Optimization](<Python/Multi-Objective Optimization/README.md>)：多目标优化入门示例
+- [期望超体积改进](<Python/Multi-Objective Optimization/EHVI_GUIDE.md>)：用预测结果的面积增量排序候选
+- [Gated DeltaNet-2 状态更新](<Python/Modern AI/DELTA_MEMORY_GUIDE.md>)：对照衰减、擦除和写入
 - [Grab](Python/Grab/README.md)：图片抓取示例
 - [Love](Python/Love/README.md)：Python 图形小程序示例
 
@@ -278,6 +282,8 @@ Learn/
 - [Basics](Matlab/Basics/README.md)：Matlab 基础命令、矩阵、绘图、脚本、函数和并行计算
 - [Modern Computing](<Matlab/Modern Computing/README.md>)：自注意力、物理约束损失、Fourier Neural Operator 与 Flow Matching 原理案例
 - [Flow Matching 教程](<Matlab/Modern Computing/FLOW_MATCHING_GUIDE.md>)：从条件路径和速度回归到 ODE 生成
+- [MeanFlow 单步采样教程](<Matlab/Modern Computing/MEAN_FLOW_SAMPLING_GUIDE.md>)：区间平均速度、Euler 积分与误差对照
+- [弱形式 SINDy 教程](<Matlab/Modern Computing/WEAK_SINDY_GUIDE.md>)：从带噪轨迹识别稀疏微分方程
 - [Multi-Objective Optimization](<Matlab/Multi-Objective Optimization/README.md>)：多目标优化算法示例
 - [Neural Network](<Matlab/Neural Network/README.md>)：分类、回归、时间序列预测等神经网络案例
 - [深度学习现代工作流与旧案例迁移](<Matlab/Neural Network/MODERN_WORKFLOW_GUIDE.md>)：说明 `trainnet`、`dlnetwork` 与历史接口的版本边界

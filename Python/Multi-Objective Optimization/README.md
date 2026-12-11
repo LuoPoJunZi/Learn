@@ -20,8 +20,11 @@
 | 迷你 NSGA-II | [examples/mini_nsga2.py](examples/mini_nsga2.py) | 演示非支配排序、拥挤距离、选择、交叉和变异 | 标准库 |
 | 简化 MOEA/D | [examples/simple_moead_decomposition.py](examples/simple_moead_decomposition.py) | 演示权重向量、分解思想和邻域更新 | 标准库 |
 | SPEA2 strength 演示 | [examples/spea2_strength_demo.py](examples/spea2_strength_demo.py) | 演示 strength 和 raw fitness 的基本含义 | 标准库 |
+| 期望超体积改进 | [examples/expected_hv_improvement.py](examples/expected_hv_improvement.py) | 按多个可能结果的面积增量选择下一次实验 | 标准库 |
 
 更完整的列表可以看 [算法索引](ALGORITHM_INDEX.md)。
+
+学过非支配解后，可以学习[期望超体积改进教程](EHVI_GUIDE.md)，手算两个候选的增量和排序。
 
 ## 如何运行
 
@@ -34,6 +37,7 @@ python "Python\Multi-Objective Optimization\examples\pareto_front_ascii_plot.py"
 python "Python\Multi-Objective Optimization\examples\mini_nsga2.py"
 python "Python\Multi-Objective Optimization\examples\simple_moead_decomposition.py"
 python "Python\Multi-Objective Optimization\examples\spea2_strength_demo.py"
+python "Python\Multi-Objective Optimization\examples\expected_hv_improvement.py"
 ```
 
 如果你的系统使用 `py` 命令：

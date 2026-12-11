@@ -1,5 +1,7 @@
 # DuckDB 数据分析入门：从 CSV 汇总到 Parquet
 
+同一份订单数据也可以用 DataFrame 表达式分析。对照[Polars 惰性查询案例](POLARS_LAZY_QUERY_GUIDE.md)，观察过滤下推和列裁剪如何改变查询计划。
+
 ## 适合人群与学习目标
 
 适合会运行 Python、读过文件读写教程，但还不熟悉 SQL 的学习者。目标是用一个订单表理解筛选、分组与聚合，区分 CSV 和 Parquet，并学会在本地内存数据库中查询数据。

@@ -12,6 +12,7 @@
 | 迷你 NSGA-II | [examples/mini_nsga2.py](examples/mini_nsga2.py) | 非支配排序、拥挤距离、交叉变异 | 进阶 |
 | 简化 MOEA/D | [examples/simple_moead_decomposition.py](examples/simple_moead_decomposition.py) | 权重向量、分解思想、邻域更新 | 进阶 |
 | SPEA2 strength 演示 | [examples/spea2_strength_demo.py](examples/spea2_strength_demo.py) | 强度值、原始适应度 | 进阶 |
+| [期望超体积改进](EHVI_GUIDE.md) | [examples/expected_hv_improvement.py](examples/expected_hv_improvement.py) | 超体积、预测不确定性、候选选择 | 进阶 |
 
 ## 怎么选示例
 

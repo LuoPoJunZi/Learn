@@ -2,6 +2,15 @@
 
 这个文件记录仓库中比较重要的文档结构调整，方便以后回看每一轮优化做了什么。
 
+## 2026-12-11
+
+- 新增 [PyTorch Muon 优化器案例](<Python/Neural Network/MUON_OPTIMIZER_GUIDE.md>)，以相同初始权重比较 AdamW 与 Muon 混合训练。
+- 新增 [Polars 惰性查询案例](<Python/Data Analysis/POLARS_LAZY_QUERY_GUIDE.md>)，复用订单 CSV 展示筛选下推、列裁剪和结果核对。
+- 新增 [Matlab MeanFlow 单步采样案例](<Matlab/Modern Computing/MEAN_FLOW_SAMPLING_GUIDE.md>)，比较解析平均速度与 Euler 积分，并以中心差分校验恒等式。
+- 新增 [Gated DeltaNet-2 状态更新](<Python/Modern AI/DELTA_MEMORY_GUIDE.md>)，比较独立擦除与写入的效果。
+- 新增 [期望超体积改进](<Python/Multi-Objective Optimization/EHVI_GUIDE.md>)，计算结果不确定时的候选面积增量。
+- 新增 [Matlab 弱形式 SINDy](<Matlab/Modern Computing/WEAK_SINDY_GUIDE.md>)，从带噪观测识别动力学并用新初值验证。
+
 ## 2026-11-20
 
 ### 目录与代码规范化

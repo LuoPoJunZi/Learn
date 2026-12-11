@@ -56,8 +56,11 @@
 | 18 | [多头潜在注意力 MLA](examples/multi_head_latent_attention.py) | KV 低维潜在压缩、按头恢复、MHA/GQA/MLA 缓存对比 | 标准库 |
 | 19 | [组相对策略优化 GRPO](examples/grpo_group_relative_policy.py) | 组内相对优势、零方差边界、裁剪目标、非负 KL 惩罚 | 标准库 |
 | 20 | [A2A 多智能体协作协议](examples/a2a_agent_protocol.py) | Agent Card 能力发现、任务状态机、协议错误与任务失败分层 | 标准库 |
+| 21 | [Gated DeltaNet-2 状态更新](examples/decoupled_delta_memory.py) | 独立擦除门、写入门与键向量干扰 | 标准库 |
 
 案例 11、12 配有 [RoPE 与分块注意力中文讲解](ATTENTION_MECHANICS_GUIDE.md)，建议在案例 1 之后阅读，再与 GQA、KV Cache 对照。
+
+案例 21 可以接在 Mamba 案例后阅读，从两维键和值手算状态更新。 [擦除门与写入门教程](DELTA_MEMORY_GUIDE.md)
 
 ## 工程专题：评测、协议与检索
 
