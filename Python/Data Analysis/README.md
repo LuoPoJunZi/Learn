@@ -1,4 +1,8 @@
-# DuckDB 数据分析入门：从 CSV 汇总到 Parquet
+# Python 数据分析：订单汇总与销量预测评估
+
+想先跑一个不用安装依赖的案例？从[销量预测评分教程](QUANTILE_FORECAST_GUIDE.md)和[标准库脚本](quantile_forecast_score.py)开始，比较三组中位数相同的预测。
+
+## DuckDB 数据分析入门：从 CSV 汇总到 Parquet
 
 同一份订单数据也可以用 DataFrame 表达式分析。对照[Polars 惰性查询案例](POLARS_LAZY_QUERY_GUIDE.md)，观察过滤下推和列裁剪如何改变查询计划。
 

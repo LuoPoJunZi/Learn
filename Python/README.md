@@ -21,6 +21,7 @@
 - [Python 3.15 新特性与迁移](Modern%20Python/PYTHON_315_MIGRATION_GUIDE.md)：先检查解释器与编码，再在独立环境验证新特性，不覆盖旧环境。
 - [DuckDB 数据分析入门](Data%20Analysis/README.md)：读取固定 CSV、执行分组汇总与参数化筛选，附可选 Parquet 临时文件验证。
 - [Polars 惰性查询](<Data Analysis/POLARS_LAZY_QUERY_GUIDE.md>)：用同一份 CSV 查看过滤下推和列裁剪。
+- [销量预测打分](<Data Analysis/QUANTILE_FORECAST_GUIDE.md>)：对比中位数误差、覆盖率和 WQL。
 - [Agent 评测入门](Modern%20AI/AGENT_EVALUATION_GUIDE.md)：纯标准库离线评测台，区分答案准确率、严格任务成功率和工具错误率。
 
 - [uv 项目工作流](UV_WORKFLOW_GUIDE.md)：从依赖声明、锁文件到环境同步与测试，在独立练习目录操作。
@@ -68,6 +69,7 @@
 - 感知机二分类
 - 逻辑回归二分类
 - 简单 MLP 学习 XOR
+- [mHC 残差混合](<Neural Network/SINKHORN_RESIDUAL_GUIDE.md>)：手算加权平均，再观察十层混合后的总和。
 
 这些示例优先使用 Python 标准库，适合先理解原理，再继续学习 NumPy、scikit-learn 或 PyTorch。
 
@@ -82,6 +84,7 @@
 当前示例：
 
 - 缩放点积注意力与因果遮罩
+- [多向量检索](<Modern AI/LATE_INTERACTION_GUIDE.md>)：对比 MaxSim 与逐词前两名平均。
 - 分组查询注意力 GQA 与 KV 头共享
 - KV Cache 自回归解码与重复计算对比
 - 贪心推测解码与目标模型成批验证

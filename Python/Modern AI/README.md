@@ -57,12 +57,15 @@
 | 19 | [组相对策略优化 GRPO](examples/grpo_group_relative_policy.py) | 组内相对优势、零方差边界、裁剪目标、非负 KL 惩罚 | 标准库 |
 | 20 | [A2A 多智能体协作协议](examples/a2a_agent_protocol.py) | Agent Card 能力发现、任务状态机、协议错误与任务失败分层 | 标准库 |
 | 21 | [Gated DeltaNet-2 状态更新](examples/decoupled_delta_memory.py) | 独立擦除门、写入门与键向量干扰 | 标准库 |
+| 22 | [多向量检索](examples/late_interaction.py) | 逐词余弦相似度、MaxSim 与前两名平均 | 标准库 |
 
 案例 11、12 配有 [RoPE 与分块注意力中文讲解](ATTENTION_MECHANICS_GUIDE.md)，建议在案例 1 之后阅读，再与 GQA、KV Cache 对照。
 
 案例 21 可以接在 Mamba 案例后阅读，从两维键和值手算状态更新。 [擦除门与写入门教程](DELTA_MEMORY_GUIDE.md)
 
 ## 工程专题：评测、协议与检索
+
+- [多向量检索打分教程](LATE_INTERACTION_GUIDE.md)：从两行相似度表看懂为什么改变聚合方式会翻转排名。
 
 - [Agent 评测入门](AGENT_EVALUATION_GUIDE.md)：固定用例、答案与过程分别计分、缺失记录检查和日志脱敏；配 [离线评测台](examples/agent_evaluation.py)，不调用真实模型。
 
@@ -99,6 +102,8 @@ python "Python\Modern AI\examples\vlm_vision_language_model.py"
 python "Python\Modern AI\examples\multi_head_latent_attention.py"
 python "Python\Modern AI\examples\grpo_group_relative_policy.py"
 python "Python\Modern AI\examples\a2a_agent_protocol.py"
+python "Python\Modern AI\examples\decoupled_delta_memory.py"
+python "Python\Modern AI\examples\late_interaction.py"
 ```
 
 这些脚本只使用标准库，不需要安装第三方依赖。

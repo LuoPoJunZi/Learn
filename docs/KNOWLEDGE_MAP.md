@@ -112,6 +112,10 @@ flowchart TD
 | 已知区间平均速度时如何一步到达目标 | [Matlab MeanFlow 采样](<../Matlab/Modern Computing/MEAN_FLOW_SAMPLING_GUIDE.md>) |
 | 如何从带噪轨迹找出方程的主要项 | [Matlab 弱形式 SINDy](<../Matlab/Modern Computing/WEAK_SINDY_GUIDE.md>) |
 | 怎样单独控制旧内容擦除和新值写入 | [Python Gated DeltaNet-2](<../Python/Modern AI/DELTA_MEMORY_GUIDE.md>) |
+| 搜索结果为什么会因一个词改变排名 | [Python 多向量检索](<../Python/Modern AI/LATE_INTERACTION_GUIDE.md>) |
+| 预测区间覆盖了所有天数，为什么还会扣分 | [Python 分位数预测评分](<../Python/Data Analysis/QUANTILE_FORECAST_GUIDE.md>) |
+| 每路都取加权平均，为什么总和还会变 | [Python mHC 残差混合](<../Python/Neural Network/SINKHORN_RESIDUAL_GUIDE.md>) |
+| 能用几十个色斑表示一幅图吗 | [Matlab 二维高斯拟合](<../Matlab/Modern Computing/GAUSSIAN_IMAGE_GUIDE.md>) |
 | 多个目标的结果还不确定时如何挑选下一次实验 | [Python 期望超体积改进](<../Python/Multi-Objective Optimization/EHVI_GUIDE.md>) |
 | 如何给矩阵权重和偏置选不同的优化器 | [Python Muon 实验](<../Python/Neural Network/MUON_OPTIMIZER_GUIDE.md>) |
 | 如何确认手写梯度是否正确 | [Mathematica 梯度检查](../Mathematica/Examples/GRADIENT_CHECK_GUIDE.md) |

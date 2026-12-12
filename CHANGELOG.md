@@ -2,6 +2,11 @@
 
 这个文件记录仓库中比较重要的文档结构调整，方便以后回看每一轮优化做了什么。
 
+## 2026-12-12
+
+- 新增三个纯标准库 Python 示例及回归测试：[多向量检索](<Python/Modern AI/LATE_INTERACTION_GUIDE.md>)、[分位数预测评分](<Python/Data Analysis/QUANTILE_FORECAST_GUIDE.md>)和 [mHC 残差混合](<Python/Neural Network/SINKHORN_RESIDUAL_GUIDE.md>)。
+- 新增 [Matlab 二维高斯图像拟合](<Matlab/Modern Computing/GAUSSIAN_IMAGE_GUIDE.md>)，用合成日落图比较两种网格密度下的重建效果。
+
 ## 2026-12-11
 
 - 新增 [PyTorch Muon 优化器案例](<Python/Neural Network/MUON_OPTIMIZER_GUIDE.md>)，以相同初始权重比较 AdamW 与 Muon 混合训练。

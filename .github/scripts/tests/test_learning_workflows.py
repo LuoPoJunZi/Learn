@@ -1,4 +1,4 @@
-"""Standard-library checks for migration semantics, agent evaluation, and optional DuckDB."""
+"""Offline checks for learning examples and optional DuckDB integration."""
 
 from __future__ import annotations
 
@@ -25,6 +25,61 @@ def load_example(name: str, relative_path: str) -> ModuleType:
 evaluation = load_example("agent_evaluation", "Python/Modern AI/examples/agent_evaluation.py")
 migration = load_example("migration_checks", "Python/Modern Python/migration_checks.py")
 sales = load_example("duckdb_sales", "Python/Data Analysis/duckdb_sales.py")
+forecast = load_example(
+    "quantile_forecast_score", "Python/Data Analysis/quantile_forecast_score.py"
+)
+retrieval = load_example("late_interaction", "Python/Modern AI/examples/late_interaction.py")
+residual = load_example("sinkhorn_residual", "Python/Neural Network/examples/sinkhorn_residual.py")
+
+
+class NumericalExampleTests(unittest.TestCase):
+    def test_forecast_width_changes_score_at_equal_coverage(self) -> None:
+        actuals = [8, 10, 12, 10]
+        medium = forecast.evaluate(actuals, [(8, 10, 12)] * 4)
+        wide = forecast.evaluate(actuals, [(4, 10, 16)] * 4)
+        self.assertEqual(medium[:2], (1, 1))
+        self.assertEqual(wide[:2], medium[:2])
+        self.assertAlmostEqual(medium[2], 0.06)
+        self.assertGreater(wide[2], medium[2])
+        self.assertAlmostEqual(forecast.quantile_loss(12, 8, 0.9), 7.2)
+
+    def test_invalid_forecasts(self) -> None:
+        for actuals, rows in [([0], [(0, 0, 1)]), ([1], [(2, 1, 3)]), ([1], [])]:
+            with self.assertRaises(ValueError):
+                forecast.evaluate(actuals, rows)
+
+    def test_pooling_per_token(self) -> None:
+        query = [(1, 0), (0, 1)]
+        doc = [(1, 0), (3, 4)]
+        self.assertEqual(retrieval.token_scores(query, doc, 1), [1, 0.8])
+        self.assertEqual(retrieval.token_scores(query, doc, 2), [0.8, 0.4])
+        for k in (0, 1.5, 3):
+            with self.assertRaises(ValueError):
+                retrieval.token_scores(query, doc, k)
+        for vector in [(0, 0), (float("nan"), 1), (float("inf"), 1)]:
+            with self.assertRaises(ValueError):
+                retrieval.cosine(vector, (0, 1))
+
+    def test_sinkhorn_rejects_invalid_rounds_and_underflow(self) -> None:
+        for rounds in (-1, 1.5):
+            with self.assertRaises(ValueError):
+                residual.sinkhorn([[0]], rounds)
+        # exp(-745) can round to zero when divided by the row sum.
+        with self.assertRaises(ValueError):
+            residual.sinkhorn([[0, 0, -745]] * 3, 1)
+
+    def test_sinkhorn_preserves_the_sum_not_each_input(self) -> None:
+        scores = [[3, 0, 0], [2, 1, 0], [1, 0, 1]]
+        inputs = [9, 3, 0]
+        baseline = residual.mix(residual.sinkhorn(scores, 0), inputs)
+        self.assertGreater(sum(baseline), sum(inputs))
+        weights = residual.sinkhorn(scores, 20)
+        for axis in (weights, zip(*weights)):
+            for row in axis:
+                self.assertAlmostEqual(sum(row), 1.0)
+        output = residual.mix(weights, inputs)
+        self.assertNotEqual(output, inputs)
+        self.assertAlmostEqual(sum(output), sum(inputs))
 
 
 class EvaluationTests(unittest.TestCase):

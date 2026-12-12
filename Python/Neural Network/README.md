@@ -32,6 +32,7 @@
 | 迷你 CNN 图像分类 | [examples/tiny_cnn_image_classification.py](examples/tiny_cnn_image_classification.py) | 用 5x5 小图像、卷积特征和简单分类器理解 CNN 分类流程 | 标准库 |
 | 分割保形回归区间 | [examples/split_conformal_regression.py](examples/split_conformal_regression.py) | 独立校准、有限样本分位数、预测区间与分布漂移 | 标准库 |
 | Muon 优化器 | [examples/muon_tiny_regression.py](examples/muon_tiny_regression.py) | 矩阵权重、参数分组与评估误差 | 可选 PyTorch CPU |
+| [mHC 残差混合教程](SINKHORN_RESIDUAL_GUIDE.md) | [examples/sinkhorn_residual.py](examples/sinkhorn_residual.py) | 行列归一化与多层信号总和 | 标准库 |
 
 用线性模型理解区间校准可阅读[保形预测中文教程](UNCERTAINTY_GUIDE.md)。学过反向传播后，可用[Muon 优化器教程](MUON_OPTIMIZER_GUIDE.md)学习如何按参数用途选择优化器。
 

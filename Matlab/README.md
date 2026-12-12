@@ -71,6 +71,7 @@
 - [Flow Matching 速度场学习与 ODE 采样](<Modern Computing/FLOW_MATCHING_GUIDE.md>)
 - [MeanFlow 单步采样与瞬时速度积分对照](<Modern Computing/MEAN_FLOW_SAMPLING_GUIDE.md>)
 - [弱形式 SINDy 方程识别](<Modern Computing/WEAK_SINDY_GUIDE.md>)
+- [二维高斯图像拟合](<Modern Computing/GAUSSIAN_IMAGE_GUIDE.md>)
 
 这些脚本适合在基础教程之后阅读，再过渡到完整 Transformer、Deep Learning Toolbox、PINN 或神经算子工作流。
 

@@ -1,6 +1,6 @@
 # Matlab 现代计算案例
 
-这个目录包含六个与现代 AI 和科学机器学习相关的轻量案例。代码优先使用基础矩阵运算，让没有额外工具箱的新手也能先理解核心公式。
+这个目录包含七个与现代 AI 和科学机器学习相关的轻量案例。代码优先使用基础矩阵运算，让没有额外工具箱的新手也能先理解核心公式。
 
 ## 适合人群
 
@@ -23,6 +23,7 @@
 | Flow Matching 速度场学习 | [flow_matching_demo.m](flow_matching_demo.m) | 条件路径、最小二乘、边际速度、ODE 采样 | 基础 Matlab |
 | MeanFlow 单步采样直觉 | [mean_flow_sampling_demo.m](mean_flow_sampling_demo.m) | 区间平均速度、Euler 对照、恒等式校验 | 基础 Matlab |
 | 弱形式 SINDy 方程识别 | [weak_sindy_demo.m](weak_sindy_demo.m) | 分部积分、稀疏回归与新轨迹验证 | 基础 Matlab |
+| [二维高斯图像拟合教程](GAUSSIAN_IMAGE_GUIDE.md) | [gaussian_image_demo.m](gaussian_image_demo.m) | 高斯基函数、RGB 最小二乘与重建误差 | 基础 Matlab |
 | Simulink RC 滤波仿真 | [SIMULINK_RC_CIRCUIT_GUIDE.md](SIMULINK_RC_CIRCUIT_GUIDE.md) | 框图建模、积分器、闭环负反馈、Scope 示波器 | Simulink |
 | MATLAB Coder 源码生成 | [MATLAB_CODER_GUIDE.md](MATLAB_CODER_GUIDE.md) | `%#codegen`、静态类型、MEX 10x 加速、独立 C 源码 | MATLAB Coder |
 | PyTorch 与 ONNX 互通 | [MATLAB_ONNX_INTEROP_GUIDE.md](MATLAB_ONNX_INTEROP_GUIDE.md) | `importONNXNetwork`、张量维度 NCHW/SSCB 对齐、Simulink AI 闭环 | Deep Learning Toolbox |
@@ -45,9 +46,10 @@ fourier_neural_operator_demo
 diagnostics = flow_matching_demo();
 meanFlowDiagnostics = mean_flow_sampling_demo();
 sindyDiagnostics = weak_sindy_demo();
+imageDiagnostics = gaussian_image_demo();
 ```
 
-六个案例都会打印关键数值并生成图形。`flow_matching_demo`、`mean_flow_sampling_demo` 和 `weak_sindy_demo` 返回诊断结构体，便于查看误差。
+七个案例都会打印关键数值并生成图形。最后四个函数还会返回诊断结构体，便于查看误差。
 
 ## 案例一：因果自注意力
 
